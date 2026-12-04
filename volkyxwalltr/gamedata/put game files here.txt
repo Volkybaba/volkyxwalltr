@@ -1,0 +1,16 @@
+Put your X-Wing Alliance game files HERE
+==========================================
+
+Put your own X-Wing Alliance (1999) data in this folder:
+- Only a standard PC installation has been tested (GOG and Steam versions have not been tested).
+
+The installed game files must be DIRECTLY inside this folder
+(not a single installer .exe, not an empty folder).
+
+For a raw CD copy: first merge the contents of the ALLIANCE
+directory into the root of this folder, then copy it here.
+
+The launcher points the engine at this folder (--game-data) and
+creates the VolkyTolky pilot on first run.
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.

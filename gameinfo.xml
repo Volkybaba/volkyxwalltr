@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Volkyxwalltr.sh</path>
+    <name>volkyxwalltr</name>
+    <desc>OpenXWA reimplementation running Star Wars: X-Wing Alliance (1999), native aarch64 Vulkan port. Turkish version. No game data included.</desc>
+    <image>./volkyxwalltr/screenshot.png</image>
+    <releasedate>19990228T000000</releasedate>
+    <developer>elyosh (OpenXWA)</developer>
+    <publisher>LucasArts</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>
